@@ -27,7 +27,8 @@ public static void main(String[] args){
     sn=sb-d;
     System.out.println("Sueldo bruto:"+sb);
     System.out.println("Descuento:"+d);
-    System.out.println("Sueldo Neto:"+sn);    
+    System.out.println("Sueldo Neto:"+sn);
+    System.out.println("Hola a todos ...!");
  }  
    
 }
